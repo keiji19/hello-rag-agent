@@ -1,0 +1,19 @@
+[project]
+name = "hello-rag-agent"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "keiji hashimoto",email = "keijihashike@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13,<3.15"
+dependencies = [
+    "faiss-cpu (>=1.13.0,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "hello_rag_agent", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
